@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-04T01:28:08Z",
+  "generated_at": "2026-12-05T08:25:30Z",
   "items": [
     {
-      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-      "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
       "source": "Decrypt",
-      "published": "2026-12-03T19:38:02Z",
+      "published": "2026-12-04T22:06:02Z",
+      "category": "Security"
+    },
+    {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "source": "Decrypt",
+      "published": "2026-12-04T18:15:47Z",
+      "category": "Security"
+    },
+    {
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "source": "CoinDesk",
+      "published": "2026-12-04T23:59:34Z",
       "category": "Policy"
     },
     {
-      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-      "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-      "source": "Decrypt",
-      "published": "2026-12-03T18:04:54Z",
+      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "source": "CoinDesk",
+      "published": "2026-12-04T11:20:46Z",
       "category": "Mining / PoW"
-    },
-    {
-      "title": "South Korea delays crypto income tax for fourth time",
-      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-      "source": "CoinDesk",
-      "published": "2026-12-03T11:18:48Z",
-      "category": "Policy"
-    },
-    {
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "source": "CoinDesk",
-      "published": "2026-12-03T10:27:34Z",
-      "category": "Policy"
-    },
-    {
-      "title": "Glamsterdam Hoodi Testnet Reschedule",
-      "url": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
-      "source": "Ethereum Foundation",
-      "published": "2026-12-01T00:00:00Z",
-      "category": "Technology"
     },
     {
       "title": "Bitcoin Optech Newsletter #433",
       "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
       "source": "Bitcoin Optech",
       "published": "2026-11-27T00:00:00Z",
+      "category": "Security"
+    },
+    {
+      "title": "Bitcoin Optech Newsletter #432",
+      "url": "https://bitcoinops.org/en/newsletters/2026/11/20/",
+      "source": "Bitcoin Optech",
+      "published": "2026-11-20T00:00:00Z",
       "category": "Security"
     }
   ]
