@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-05T08:25:30Z",
+  "generated_at": "2026-12-06T08:09:38Z",
   "items": [
+    {
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "source": "CoinDesk",
+      "published": "2026-12-05T13:00:00Z",
+      "category": "Policy"
+    },
     {
       "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
       "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
@@ -21,13 +28,6 @@
       "source": "CoinDesk",
       "published": "2026-12-04T23:59:34Z",
       "category": "Policy"
-    },
-    {
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "source": "CoinDesk",
-      "published": "2026-12-04T11:20:46Z",
-      "category": "Mining / PoW"
     },
     {
       "title": "Bitcoin Optech Newsletter #433",
