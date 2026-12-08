@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-07T08:55:56Z",
+  "generated_at": "2026-12-08T11:16:17Z",
   "items": [
     {
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+      "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
       "source": "Decrypt",
-      "published": "2026-12-06T15:18:20Z",
-      "category": "Policy"
+      "published": "2026-12-08T10:52:16Z",
+      "category": "Security"
     },
     {
-      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-      "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+      "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+      "source": "Decrypt",
+      "published": "2026-12-08T10:12:57Z",
+      "category": "Security"
+    },
+    {
+      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+      "url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
       "source": "CoinDesk",
-      "published": "2026-12-07T04:39:32Z",
+      "published": "2026-12-08T09:54:03Z",
       "category": "Technology"
     },
     {
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
       "source": "CoinDesk",
-      "published": "2026-12-06T19:30:00Z",
-      "category": "Technology"
-    },
-    {
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "source": "Decrypt",
-      "published": "2026-12-06T16:01:03Z",
+      "published": "2026-12-08T01:27:08Z",
       "category": "Technology"
     },
     {
