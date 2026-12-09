@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-08T11:16:17Z",
+  "generated_at": "2026-12-09T11:58:02Z",
   "items": [
+    {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "source": "SEC",
+      "published": "2026-12-08T14:06:33Z",
+      "category": "Policy"
+    },
+    {
+      "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+      "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+      "source": "CoinDesk",
+      "published": "2026-12-09T07:09:51Z",
+      "category": "Mining / PoW"
+    },
+    {
+      "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+      "source": "CoinDesk",
+      "published": "2026-12-09T06:53:45Z",
+      "category": "Policy"
+    },
+    {
+      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+      "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+      "source": "Decrypt",
+      "published": "2026-12-08T14:01:02Z",
+      "category": "Policy"
+    },
     {
       "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
       "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
@@ -9,39 +37,11 @@
       "category": "Security"
     },
     {
-      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-      "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-      "source": "Decrypt",
-      "published": "2026-12-08T10:12:57Z",
-      "category": "Security"
-    },
-    {
-      "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
-      "url": "https://www.coindesk.com/tech/2026/12/04/aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
-      "source": "CoinDesk",
-      "published": "2026-12-08T09:54:03Z",
-      "category": "Technology"
-    },
-    {
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "source": "CoinDesk",
-      "published": "2026-12-08T01:27:08Z",
-      "category": "Technology"
-    },
-    {
-      "title": "A security warning about the BN254 curve",
-      "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "title": "PQAI #2: Cryptographic War Mode",
+      "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
       "source": "Ethereum Foundation",
-      "published": "2026-12-06T00:00:00Z",
+      "published": "2026-12-08T00:00:00Z",
       "category": "Technology"
-    },
-    {
-      "title": "Bitcoin Optech Newsletter #433",
-      "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
-      "source": "Bitcoin Optech",
-      "published": "2026-11-27T00:00:00Z",
-      "category": "Security"
     }
   ]
 }
