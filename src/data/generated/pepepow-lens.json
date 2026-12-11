@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-10T14:50:52Z",
+  "generated_at": "2026-12-11T15:46:35Z",
   "items": [
     {
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "source": "Decrypt",
-      "published": "2026-12-09T17:19:04Z",
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "source": "CoinDesk",
+      "published": "2026-12-11T05:08:46Z",
       "category": "Security"
+    },
+    {
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "source": "Decrypt",
+      "published": "2026-12-11T10:01:56Z",
+      "category": "Policy"
+    },
+    {
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+      "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "source": "CoinDesk",
+      "published": "2026-12-10T20:05:47Z",
+      "category": "Policy"
     },
     {
       "title": "Introducing the Ethereum Kernel",
@@ -16,25 +30,11 @@
       "category": "Security"
     },
     {
-      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
       "source": "Decrypt",
-      "published": "2026-12-10T13:34:20Z",
-      "category": "Mining / PoW"
-    },
-    {
-      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-      "url": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
-      "source": "CoinDesk",
-      "published": "2026-12-10T06:03:54Z",
-      "category": "Mining / PoW"
-    },
-    {
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-      "source": "CoinDesk",
-      "published": "2026-12-09T17:14:15Z",
-      "category": "Policy"
+      "published": "2026-12-10T19:46:03Z",
+      "category": "Technology"
     },
     {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
