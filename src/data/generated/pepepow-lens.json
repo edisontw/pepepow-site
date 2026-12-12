@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:46:35Z",
+  "generated_at": "2026-12-12T15:04:13Z",
   "items": [
     {
       "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
@@ -7,6 +7,13 @@
       "source": "CoinDesk",
       "published": "2026-12-11T05:08:46Z",
       "category": "Security"
+    },
+    {
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "source": "Decrypt",
+      "published": "2026-12-12T15:01:03Z",
+      "category": "Technology"
     },
     {
       "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
@@ -28,13 +35,6 @@
       "source": "Ethereum Foundation",
       "published": "2026-12-09T00:00:00Z",
       "category": "Security"
-    },
-    {
-      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "source": "Decrypt",
-      "published": "2026-12-10T19:46:03Z",
-      "category": "Technology"
     },
     {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
