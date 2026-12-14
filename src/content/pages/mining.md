@@ -2,7 +2,7 @@
 title: "Mining"
 description: "Mine PEPEW with current HooHash V110 software, pool references, setup steps, HiveOS guidance, and practical safety checks."
 date: "2020-04-13 11:18:48"
-updated: "2026-12-12T03:14:00Z"
+updated: "2026-12-14T11:54:00Z"
 slug: "mining"
 categories: []
 tags: []
@@ -21,9 +21,9 @@ You can participate with supported CPU or GPU hardware, either through a pool or
 
 ## December 2026 mining update
 
-**Important miner upgrade — 12 December 2026:** Foztor recommends upgrading to **v1.5.0** because it fixes a critical bug in PEPEPOW Stratum handling. Miners reported invalid shares with the previous release, including on Zpool. Upgrade before continuing production mining, then verify accepted and rejected shares on your pool dashboard. Local hashrate alone does not establish that work is being accepted.
+**Important miner upgrade — 13 December 2026:** Foztor v1.5.2 is now recommended. It adds optional same-GPU PEPEPOW + MCA dual mining. The earlier v1.5.0 release fixed a critical bug in PEPEPOW Stratum handling. Miners reported invalid shares with the previous release, including on Zpool. Upgrade before continuing production mining, then verify accepted and rejected shares on your pool dashboard. Local hashrate alone does not establish that work is being accepted.
 
-The preceding v1.4.31 release introduced a new terminal user interface (with `--no-tui` to disable it) and performance improvements for AVX2, AVX512 and NVIDIA SM70, SM86, SM89 and SM120 architectures. Use v1.5.0 rather than v1.4.31 for the PEPEPOW Stratum fix. These release details are from Foztor's developer announcements.
+The preceding v1.4.31 release introduced a new terminal user interface (with `--no-tui` to disable it) and performance improvements for AVX2, AVX512 and NVIDIA SM70, SM86, SM89 and SM120 architectures. Use v1.5.2 rather than v1.4.31; the Stratum fix was introduced in v1.5.0. These release details are from Foztor's developer announcements.
 
 Recent miner optimizations have significantly improved GPU performance on HooHash V110. Consumer-grade GPUs can now achieve high hashrates without strong FP64 hardware performance.
 
@@ -55,44 +55,58 @@ Successful blocks pay the applicable PEPEW block reward and transaction fees acc
 
 ## PEPEPOW mining quick start
 
-The recommended releases below reflect Foztor's 12 December 2026 upgrade notice and the FKFC GitHub release published on 11 December 2026.
+The recommended releases below reflect Foztor's v1.5.2 announcement dated 13 December 2026 and the FKFC GitHub v0.8.6 release published on 13 December 2026 (UTC).
 
 - **Algorithm:** HooHash V110 (PEPEPOW variant).
-- **NVIDIA / CPU:** Foztor v1.5.0 (important PEPEPOW Stratum fix).
-- **AMD:** FKFC Miner v0.8.3; Foztor also recommends Nightfall as an alternative for AMD.
+- **NVIDIA / CPU:** Foztor v1.5.2 (optional PEPEPOW + MCA dual mining; Stratum fix introduced in v1.5.0).
+- **AMD:** FKFC Miner v0.8.6; Foztor also recommends Nightfall as an alternative for AMD.
 - **PEPEPOW detection in Foztor miners:** v1.4.19 and later can automatically detect PEPEPOW from a valid PEPEPOW wallet address. The older `--pepepow` flag is no longer required for these releases.
 
 ### Miner Options and Downloads
 
 | Hardware | Recommended miner | Release / download |
 | --- | --- | --- |
-| NVIDIA GPU (CUDA) | Foztor `hoo_gpu` | [v1.5.0](https://htn.foztor.net/hoo_gpu-1.5.0.tar.gz) |
-| x86-64 CPU (AVX2) | Foztor `hoo_cpu` | [v1.5.0](https://htn.foztor.net/hoo_cpu-1.5.0.tar.gz) |
-| NVIDIA GPU + x86-64 CPU | Foztor `hoo_xpu` | [v1.5.0](https://htn.foztor.net/hoo_xpu-1.5.0.tar.gz) |
+| NVIDIA GPU (CUDA) | Foztor `hoo_gpu` | [v1.5.2](https://htn.foztor.net/hoo_gpu-1.5.2.tar.gz) |
+| x86-64 CPU (AVX2) | Foztor `hoo_cpu` | [v1.5.2](https://htn.foztor.net/hoo_cpu-1.5.2.tar.gz) |
+| NVIDIA GPU + x86-64 CPU | Foztor `hoo_xpu` | [v1.5.2](https://htn.foztor.net/hoo_xpu-1.5.2.tar.gz) |
 | ARM64 CPU | Foztor `hoo_cpu_arm` | [Current ARM64 package](https://htn.foztor.net/hoo_cpu_arm.tar.gz) |
-| AMD GPU | FKFC Miner | [v0.8.3 release](https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.3) |
+| AMD GPU | FKFC Miner | [v0.8.6 release](https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.6) |
 
-See the [Foztor download page](https://htn.foztor.net/) and [FKFC release history](https://github.com/hempy420/fkfc-miner-releases/releases/) for subsequent updates. The ARM64 download URL is unversioned; confirm the installed version before mining. FKFC v0.8.3 retains PEPEW flight sheet support; its published RX 6000 performance improvements are for HTN, not measured PEPEW gains.
+See the [Foztor download page](https://htn.foztor.net/) and [FKFC release history](https://github.com/hempy420/fkfc-miner-releases/releases/) for subsequent updates. The ARM64 download URL is unversioned; confirm the installed version before mining. FKFC v0.8.6 fixes repeated MCA work and improves MCA-only mining. Its release notes state that PEPEW is unchanged from v0.8.5. These changes are not evidence of higher PEPEW hashrate.
 
 Check each developer's release notes for supported hardware, operating systems, fees, and installation requirements. Foztor's Linux builds can also be used through a compatible Windows WSL environment. New releases may supersede the versions listed here.
 
 #### Foztor CPU Miner (Linux / WSL)
 
 ```bash
-wget https://htn.foztor.net/hoo_cpu-1.5.0.tar.gz -O hoo_cpu-1.5.0.tar.gz && tar -xzf hoo_cpu-1.5.0.tar.gz
+wget https://htn.foztor.net/hoo_cpu-1.5.2.tar.gz -O hoo_cpu-1.5.2.tar.gz && tar -xzf hoo_cpu-1.5.2.tar.gz
 cd hoo_cpu
 ```
 
 #### Foztor NVIDIA GPU Miner (Linux / WSL)
 
 ```bash
-wget https://htn.foztor.net/hoo_gpu-1.5.0.tar.gz -O hoo_gpu-1.5.0.tar.gz && tar -xzf hoo_gpu-1.5.0.tar.gz
+wget https://htn.foztor.net/hoo_gpu-1.5.2.tar.gz -O hoo_gpu-1.5.2.tar.gz && tar -xzf hoo_gpu-1.5.2.tar.gz
 cd hoo_gpu
 ```
 
 #### FKFC AMD GPU Miner
 
-Download the appropriate package and follow the instructions on the [FKFC Miner release page](https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.3). Use a PEPEPOW-compatible configuration; the Foztor command examples below do not apply to FKFC.
+Download the appropriate package and follow the instructions on the [FKFC Miner release page](https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.6). Use a PEPEPOW-compatible configuration; the Foztor command examples below do not apply to FKFC.
+
+### Optional PEPEPOW + MCA dual mining (Foztor v1.5.2)
+
+The new `--dual-gpu` option in `hoo_gpu` and `hoo_xpu` allows the same supported NVIDIA GPU to mine PEPEPOW (PEPEW) and Mercatura (MCA) concurrently.
+
+- **Supported GPU architectures:** Volta (SM70) and Ampere (SM80/SM86, including RTX 30-series cards). Unsupported GPUs automatically fall back to single-coin HTN/PEPEPOW mining.
+- **GPU mode:** `hoo_gpu --dual-gpu` mines PEPEW + MCA when configured for PEPEPOW. Use the supplied `mine_dual_pepew_gpu.sh` sample script.
+- **XPU mode:** `hoo_xpu --dual-gpu` mines PEPEW + MCA on supported GPUs while the CPU mines MCA. Use `mine_dual_pepew_xpu.sh`. This is not simultaneous CPU mining of PEPEW.
+- **Developer fees:** MCA 1.0% (reduced from 1.5% in v1.5.1); GPU PEPEPOW/HTN 2.0%. The MCA fee reduction does not reduce the PEPEPOW fee.
+- **Auto-tuning:** startup calibration selects stable configurations, with GPU tuning results cached for subsequent launches. Use `--reset-autotune` to recalibrate. The new MCA CPU solver and GPU performance improvements are MCA-specific; they are not a measured PEPEW hashrate improvement.
+
+Download and extract the v1.5.2 package, review the PEPEW-specific sample script, and configure your own PEPEW and MCA wallets and pool endpoints before launching it. The option shown above is not a complete command. Single-coin PEPEW mining remains available; dual mining is optional.
+
+Compare PEPEW accepted shares, rejected shares, effective hashrate, power consumption and MCA output against single-coin mining under similar conditions. Dual mining does not guarantee unchanged PEPEW hashrate or higher net rewards. The feature and fee details above are from the developer's release announcement; no independent performance benchmark is claimed here.
 
 ### Basic mining flow
 
@@ -146,8 +160,8 @@ Suggested baseline:
 
 | Setting | Value |
 | --- | --- |
-| NVIDIA / CPU package | Foztor v1.5.0 `hoo_gpu`, `hoo_cpu`, `hoo_xpu`, or matching ARM64 build |
-| AMD package | [FKFC v0.8.3 HiveOS release](https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.3) |
+| NVIDIA / CPU package | Foztor v1.5.2 `hoo_gpu`, `hoo_cpu`, `hoo_xpu`, or matching ARM64 build |
+| AMD package | [FKFC v0.8.6 HiveOS release](https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.6) |
 | Installation source | [Foztor downloads](https://htn.foztor.net/) or the FKFC release page |
 | Pool URL | current PEPEPOW Stratum URL from the selected pool |
 | Wallet | your PEPEW receiving address |

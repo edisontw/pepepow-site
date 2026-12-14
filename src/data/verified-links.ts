@@ -9,7 +9,7 @@ export const verifiedLinks = {
   explorerPublicSummaryApi: 'https://explorer.pepepow.net/monitor/api/public-summary',
   androidWalletReleases: 'https://github.com/edisontw/pepepow-android-wallet-v2/releases',
   htnMiner: 'https://htn.foztor.net/',
-  fkfcMiner: 'https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.3',
+  fkfcMiner: 'https://github.com/hempy420/fkfc-miner-releases/releases/tag/v0.8.6',
   communityPool: 'https://community-pool.pepepow.org/',
   labPool: 'https://pool.pepepow.net/',
   discord: 'https://discord.gg/sJgDVRkBcq',
