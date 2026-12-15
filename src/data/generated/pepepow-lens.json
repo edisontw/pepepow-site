@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-14T14:52:58Z",
+  "generated_at": "2026-12-15T19:50:42Z",
   "items": [
     {
-      "title": "Morning Minute: Washington Turns AI on the Hackers",
-      "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
       "source": "Decrypt",
-      "published": "2026-12-14T13:03:28Z",
+      "published": "2026-12-15T14:01:02Z",
       "category": "Security"
     },
     {
-      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
       "source": "Decrypt",
-      "published": "2026-12-14T12:20:45Z",
-      "category": "Security"
+      "published": "2026-12-15T18:46:03Z",
+      "category": "Policy"
     },
     {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
       "source": "CoinDesk",
-      "published": "2026-12-12T17:16:39Z",
-      "category": "Security"
+      "published": "2026-12-15T17:43:48Z",
+      "category": "Policy"
     },
     {
-      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "title": "Live updates: Bitcoin slips below $45,000 as stocks continue to struggle",
+      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
       "source": "CoinDesk",
-      "published": "2026-12-14T05:16:13Z",
-      "category": "Technology"
-    },
-    {
-      "title": "Introducing the Ethereum Kernel",
-      "url": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel",
-      "source": "Ethereum Foundation",
-      "published": "2026-12-09T00:00:00Z",
-      "category": "Security"
+      "published": "2026-12-15T10:46:49Z",
+      "category": "Policy"
     },
     {
       "title": "Bitcoin Optech Newsletter #434",
       "url": "https://bitcoinops.org/en/newsletters/2026/12/04/",
       "source": "Bitcoin Optech",
       "published": "2026-12-04T00:00:00Z",
+      "category": "Security"
+    },
+    {
+      "title": "Bitcoin Optech Newsletter #433",
+      "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+      "source": "Bitcoin Optech",
+      "published": "2026-11-27T00:00:00Z",
       "category": "Security"
     }
   ]
