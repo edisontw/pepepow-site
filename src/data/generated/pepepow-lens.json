@@ -1,19 +1,33 @@
 {
-  "generated_at": "2026-12-28T07:22:45Z",
+  "generated_at": "2026-12-29T07:39:52Z",
   "items": [
     {
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
       "source": "CoinDesk",
-      "published": "2026-12-28T05:08:50Z",
+      "published": "2026-12-29T07:05:23Z",
       "category": "Mining / PoW"
     },
     {
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
       "source": "CoinDesk",
-      "published": "2026-12-25T15:00:00Z",
-      "category": "Security"
+      "published": "2026-12-29T04:52:00Z",
+      "category": "Policy"
+    },
+    {
+      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "source": "Decrypt",
+      "published": "2026-12-28T12:01:03Z",
+      "category": "Policy"
+    },
+    {
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "source": "Decrypt",
+      "published": "2026-12-28T22:12:01Z",
+      "category": "Technology"
     },
     {
       "title": "Bitcoin Optech Newsletter #435",
@@ -28,20 +42,6 @@
       "source": "Ethereum Foundation",
       "published": "2026-12-09T00:00:00Z",
       "category": "Security"
-    },
-    {
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "source": "SEC",
-      "published": "2026-12-08T14:06:33Z",
-      "category": "Policy"
-    },
-    {
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "source": "Decrypt",
-      "published": "2026-12-25T18:01:02Z",
-      "category": "Major"
     }
   ]
 }
