@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-30T07:16:08Z",
+  "generated_at": "2026-12-31T07:19:43Z",
   "items": [
+    {
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "source": "CoinDesk",
+      "published": "2026-12-30T16:47:55Z",
+      "category": "Policy"
+    },
+    {
+      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+      "source": "CoinDesk",
+      "published": "2026-12-30T11:55:26Z",
+      "category": "Policy"
+    },
     {
       "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
       "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
@@ -14,20 +28,6 @@
       "source": "Decrypt",
       "published": "2026-12-29T19:16:03Z",
       "category": "Mining / PoW"
-    },
-    {
-      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-      "source": "CoinDesk",
-      "published": "2026-12-29T07:05:23Z",
-      "category": "Mining / PoW"
-    },
-    {
-      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-      "source": "CoinDesk",
-      "published": "2026-12-29T04:52:00Z",
-      "category": "Policy"
     },
     {
       "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
